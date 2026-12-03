@@ -23,7 +23,6 @@ function Update(){
     if (sec<10 & sec>0){
         sec = "0" + sec;
     }
-    }
     document.querySelector(".year").innerHTML = year;
     document.querySelector(".day").innerHTML = day;
     document.querySelector(".hour").innerHTML = hour;
