@@ -33,5 +33,5 @@ function Update(){
 
 
 function Check(){
-    setInterval(Update,1);
+    setInterval(Update,100);
 }
